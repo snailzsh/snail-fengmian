@@ -11,9 +11,9 @@
 无人版换风格：对比卡片 [faceless-compare_3x4](examples/faceless-compare_3x4.jpg)、霓虹撞色 [faceless-neon_3x4](examples/faceless-neon_3x4.jpg)。
 
 <!-- styles:start -->
-## 23 种风格示例
+## 24 种风格示例
 
-同一个题目「原子弹＝家庭作业？」、同一张作者照片，每种风格各出一张（3:4，Codex 生图，没有后期修改）。风格怎么写在 [`references/styles.md`](references/styles.md)。
+1–23 号用同一个题目「原子弹＝家庭作业？」、同一张作者照片，每种风格各出一张；24 号是后加的，示例题目是 PPT 提示词合集（3:4，Codex 生图，没有后期修改）。风格怎么写在 [`references/styles.md`](references/styles.md)。
 
 ![风格墙](examples/styles-wall.jpg)
 
@@ -28,8 +28,8 @@
 | <img src="examples/styles/s13.jpg" width="200"> | <img src="examples/styles/s14.jpg" width="200"> | <img src="examples/styles/s15.jpg" width="200"> | <img src="examples/styles/s16.jpg" width="200"> |
 | **17. 纯文字强排** | **18. 思考提问手写** | **19. 马克笔圈画** | **20. 贴纸活力** |
 | <img src="examples/styles/s17.jpg" width="200"> | <img src="examples/styles/s18.jpg" width="200"> | <img src="examples/styles/s19.jpg" width="200"> | <img src="examples/styles/s20.jpg" width="200"> |
-| **21. 书房知性** | **22. 户外手写竖排** | **23. 背影构图** |
-| <img src="examples/styles/s21.jpg" width="200"> | <img src="examples/styles/s22.jpg" width="200"> | <img src="examples/styles/s23.jpg" width="200"> |
+| **21. 书房知性** | **22. 户外手写竖排** | **23. 背影构图** | **24. 深蓝底黄色立体字** |
+| <img src="examples/styles/s21.jpg" width="200"> | <img src="examples/styles/s22.jpg" width="200"> | <img src="examples/styles/s23.jpg" width="200"> | <img src="examples/styles/s24.jpg" width="200"> |
 <!-- styles:end -->
 
 ## 三种模式
