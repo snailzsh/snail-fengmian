@@ -1,5 +1,5 @@
 """Usage:
-  python3 check.py <cover.png> <3:4|4:3|16:9>              量宽高比，出 25% 缩略图 cover_thumb.png
+  python3 check.py <cover.png> <ratio>                     量宽高比（如 3:4、4:3、16:9、21:9、9:16、1:1、2:3），出 25% 缩略图 cover_thumb.png
   python3 check.py --sheet <out.jpg> <img1> <label1> ...   拼对比图
 """
 import sys, os, glob
@@ -32,9 +32,11 @@ if sys.argv[1] == '--sheet':
     S.convert('RGB').save(out, quality=90); print(out, S.size); sys.exit()
 
 p, ratio = sys.argv[1], sys.argv[2]
-a, b = map(int, ratio.split(':')); im = Image.open(p); w, h = im.size
-ok = abs(w * b - h * a) <= max(a, b) * 2
-print(f'{p}: {w}x{h}  target {ratio}  {"OK 比例对" if ok else "WRONG 比例不对"}')
-tp = os.path.splitext(p)[0] + '_thumb.png'; im.resize((w // 4, h // 4), Image.LANCZOS).save(tp)
+a, b = map(float, ratio.split(':')); im = Image.open(p); w, h = im.size
+target = a / b; actual = w / h
+err = abs(actual - target) / target
+ok = err <= 0.03
+print(f'{p}: {w}x{h}  actual {actual:.3f} vs target {ratio} ({target:.3f}, err {err*100:.1f}%)  {"OK 比例对" if ok else "WRONG 比例不对"}')
+tp = os.path.splitext(p)[0] + '_thumb.png'; im.resize((max(1, w // 4), max(1, h // 4)), Image.LANCZOS).save(tp)
 print('thumbnail（目视检查标题和主体能否一眼认出）:', tp)
 sys.exit(0 if ok else 3)
