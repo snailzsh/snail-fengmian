@@ -2,10 +2,15 @@ MIT License
 
 Copyright (c) 2026 snailzsh
 
-Portions adapted from:
-- simon-skills, Copyright (c) 2026 trustfuture, MIT License
-- gbro-cover-design, Copyright (c) 2026 狗哥笔记, MIT License
-- Punk-Skill (v1.0.0-mit), Copyright (c) 2026 adrianpunk, MIT License
+Portions adapted from (MIT License):
+- simon-skills (https://github.com/trustfuture/simon-skills), Copyright (c) 2026 trustfuture, MIT License
+- gbro-cover-design (https://github.com/pyang5166/gbro-cover-design; portions derived from oh-my-cover-design, Copyright (c) 2026 feitangyuan, MIT License), Copyright (c) 2026 狗哥笔记, MIT License
+- Punk-Skill v1.0.0-mit (https://github.com/adrianpunk/Punk-Skill, tag v1.0.0-mit, commit 0380629c81b4cc6870722cb99fb6fe0ee416b56f), Copyright (c) 2026 adrianpunk, MIT License
+- vane-gpt-image-skills / versatile-cover-designer (https://github.com/VaneAi888/vane-gpt-image-skills), Copyright (c) 2026 VaneAi888, MIT License
+
+Design concepts referenced (no upstream code or trademark assets copied; MIT License):
+- oil-cover (https://github.com/oil-oil/oil-cover), Copyright (c) 2026 oil 欧呦 (oil-oil), MIT License
+- xhs-cover-skill (https://github.com/Vivixiao980/xhs-cover-skill), Copyright (c) 2026 Vivi, MIT License
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
